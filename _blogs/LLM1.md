@@ -22,6 +22,7 @@ Ollama + Docker
 >>> Install complete. Run 'ollama' from the command line.
 ```
 
+如果用安装包安装好后同样也是在PowerShell里运行Ollama：
 ```
 (base) PS C:\Users\zzyna> ollama
 
