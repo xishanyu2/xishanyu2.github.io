@@ -65,6 +65,8 @@ LM Studio + DeepSeek Harness
 	<img src='/images/屏幕截图 2026-12-04 091537.png'>
 </div>
 
+---
+
 [Qwen3.8-Flash-Next：全新架构，迈向极致性价比](https://qwen.ai/blog?id=qwen3.8-flash-next)
 
 <div align=center>
