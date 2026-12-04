@@ -6,6 +6,9 @@ permalink: /blogs/LLM1
 
 Ollama + Docker
 
+上学期给本科生讲大模型数据标注时（2026/06/03），考虑到学生电脑配置，换成了展示用Ollama本地部署大模型。
+
+下面简单记录安装使用过程，不做详细介绍。
 
 [Download Ollama on Windows](https://ollama.com/download/windows)
 [Download manually](https://ollama.com/download/OllamaSetup.exe)
