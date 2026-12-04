@@ -181,7 +181,7 @@ Thinking...
 | `ollama rm <model>`   | 删除模型      |
 | `ollama serve`        | 启动 API 服务 |
 
-日常使用频率最高的组合是 run、list、ps、rm 四个：跑模型、盘库存、看内存、清空间。
+日常使用频率最高的组合是 `run`、`list`、`ps`、`rm` 四个：跑模型、盘库存、看内存、清空间。
 
 [Docker Desktop: The #1 Containerization Tool for Developers | Docker](https://www.docker.com/products/docker-desktop/)
 
