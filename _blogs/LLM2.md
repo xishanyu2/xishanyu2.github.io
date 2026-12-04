@@ -98,7 +98,7 @@ LM Studio + DeepSeek Harness
 	<img src='/images/屏幕截图 2026-12-04 095342.png'>
 </div>
 
-点击「添加模型供应商」->「自定义模型 API」：
+依次点击「模型」->「添加模型供应商」->「自定义模型 API」：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 095750.png'>
 </div>
