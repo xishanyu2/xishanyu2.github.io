@@ -196,5 +196,24 @@ Ollama 常用命令如下：
 
 ---
 
-[Docker Desktop](https://www.docker.com/products/docker-desktop/)
+```
+(base) PS C:\Users\zzyna> ollama
+>>> E:\papers\Melitz2003翻译.doc总结这个文档
+Thinking...
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Input:** The user provided a file path: `E:\papers\Melitz2003 翻译.doc`.
+    *   **Task:** Summarize the content of this document ("总结这个文档").
+    *   **Problem:** I am an AI text model. I do not have direct access to the user's local file system. I cannot read files from their specific drive (E:).
+    *   **Knowledge Retrieval:** The filename mentions "Melitz2003". This refers to a very famous academic paper: James H. Melitz, "The Impact of Trade on IntraIndustry Specializations" (actually, the full title is "The Impact of Trade on Industry Concentration and Firm Heterogeneity", but it's better known as "Importing, Exporting, and Productivity" or specifically the *Trade and Productivity* paper).
+    *   **Correction:** Wait, let me double-check Melitz's most famous 2003 paper. It is usually cited as Melitz (2003) "The Impact of Trade on Intra-Industry Specializations". Actually, looking at standard literature:
+
+...
+
+```
+
+可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（一直说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
+
+所以我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似端的界面窗口。
 
