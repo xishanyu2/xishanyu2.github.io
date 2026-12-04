@@ -107,7 +107,7 @@ LM Studio + DeepSeek Harness
 「显示名称」是在上一张图里模型显示的名称，随便填比如`lmstudio`  
 「API 协议」保持/选择「OpenAI Chat Completions」  
 「API 密钥」随便填  
-「API 地址」回到LM Studio，在Model Server里「Reachable at:」，复制后填入DSH时需要写成`http://127.0.0.1:1234/v1`  
+「API 地址」回到LM Studio，在Model Server里找到「Reachable at:」，复制后填入DSH时需要写成`http://127.0.0.1:1234/v1`  
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 102740.png'>
 </div>
