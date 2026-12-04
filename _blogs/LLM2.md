@@ -116,12 +116,12 @@ LM Studio + DeepSeek Harness
 点击「添加模型」，「模型ID」写`qwen/qwen3.8-27b`（即上图中各个模型llm后的蓝色字段）  
 「显示名称」是在DSH界面换选时显示的名称可以填`Qwen3.8-27B`：
 <div align=center>
-	<img src='/images/屏幕截图 2026-12-04 10243.png'>
+	<img src='/images/屏幕截图 2026-12-04 102433.png'>
 </div>
 
 保存后可以在DSH界面选择我们已经本地部署好的`qwen3.8-27b`：
 <div align=center>
-	<img src='/images/屏幕截图 2026-12-04 10381.png'>
+	<img src='/images/屏幕截图 2026-12-04 103817.png'>
 </div>
 
 6、同样测试是否能简单对话：
