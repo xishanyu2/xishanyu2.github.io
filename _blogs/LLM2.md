@@ -121,7 +121,7 @@ LM Studio + DeepSeek Harness
 
 ---
 
-保存后可以在DSH界面选择我们已经本地部署好的`qwen3.8-27b`：
+保存后可以在DSH界面选择我们已经本地部署好的Qwen3.8-27B：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 103817.png'>
 </div>
