@@ -114,7 +114,7 @@ LM Studio + DeepSeek Harness
 > 先加载模型(Load Model)选择下载好的`qwen3.8-27b`，再点状态(status)：Stopped->Running
 
 点击「添加模型」，「模型ID」写`qwen/qwen3.8-27b`（即上图中各个模型llm后的蓝色字段）  
-「显示名称」是在DSH界面换选时显示的名称可以填`Qwen3.8-27B`：
+「显示名称」是在DSH界面换选时显示的名称，可以填`Qwen3.8-27B`：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 102433.png'>
 </div>
