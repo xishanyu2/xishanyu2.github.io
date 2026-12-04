@@ -135,7 +135,7 @@ LM Studio + DeepSeek Harness
 
 ---
 
-需要在LM Studio里修改上下文长度：在左下角点击齿轮图标进入设置，把Context Length（上下文长度）数值从`8192`手动改成更大，重新加载模型让新配置生效。
+需要在LM Studio里修改模型上下文长度：在左下角点击齿轮图标进入设置，把Context Length（上下文长度）数值从`8192`手动改成更大，重新加载模型让新配置生效。
 <div align=center>
 	<img src='/images/Pasted image 20261204182519.png'>
 </div>
