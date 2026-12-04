@@ -8,10 +8,12 @@ Ollama + Docker
 
 上学期给本科生讲大模型数据标注时（2026/06/03），考虑到学生电脑配置，换成了展示用Ollama本地部署大模型。
 
-下面简单记录安装使用过程，不做详细介绍。
+下面简单记录安装使用过程，不做详细介绍：
 
-[Download Ollama on Windows](https://ollama.com/download/windows)
-[Download manually](https://ollama.com/download/OllamaSetup.exe)
+安装：
+- 可以直接下载安装包：[Download manually](https://ollama.com/download/OllamaSetup.exe)
+- 也可以用PowerShell：[Download Ollama on Windows](https://ollama.com/download/windows)
+
 
 ```
 (base) PS C:\Users\zzyna> irm https://ollama.com/install.ps1 | iex
@@ -173,6 +175,8 @@ Thinking...
 
 简言之，这张图用抽象图形直观呈现了**输入图像→多层特征处理→输出类别**的分类任务逻辑，通过“猫的图片被正确分类”的案例，体现模型的学习与推理能力（下方“狗”可作为潜在的另一类输入示例，未实际参与本次分类流程）。
 ```
+
+常用命令如下：
 
 | 命令                    | 功能        |
 | --------------------- | --------- |
