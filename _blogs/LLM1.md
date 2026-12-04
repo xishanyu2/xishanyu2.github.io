@@ -12,8 +12,7 @@ Ollama + Docker
 
 安装：
 - 可以直接下载安装包：[Download manually](https://ollama.com/download/OllamaSetup.exe)
-- 也可以用PowerShell：[Download Ollama on Windows](https://ollama.com/download/windows)
-
+- 也可以用PowerShell：
 
 ```
 (base) PS C:\Users\zzyna> irm https://ollama.com/install.ps1 | iex
