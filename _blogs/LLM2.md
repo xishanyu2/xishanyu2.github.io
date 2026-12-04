@@ -120,14 +120,18 @@ LM Studio + DeepSeek Harness
 	<img src='/images/Pasted image 20261204104223.png'>
 </div>
 
+---
+
 需要在LM Studio里修该上下文长度：在左下角点击齿轮图标进入设置，Context Length（上下文长度）把数值从`8192`手动改成更大，重新加载模型让新配置生效。
 <div align=center>
 	<img src='/images/Pasted image 20261204182519.png'>
 </div>
 
+---
+
 重新测试：
 <div align=center>
-	<img src='/images/Pasted image 202612041042487.png'>
+	<img src='/images/Pasted image 20261204104248.png'>
 </div>
 
 这样我们就能用DSH这个Agent，只不过模型“大脑”接的是Qwen3.8-27B，但已经能够长出“手脚”操作和新建、修改电脑文件了！
