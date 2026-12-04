@@ -86,6 +86,8 @@ Select model to run: Type to filter...
 ↑/↓ navigate • enter launch • → configure • esc quit
 ```
 
+根据自己的电脑配置选择合适（能带得动）的模型：
+
 ```
 Download qwen3.5:4b?
 
@@ -104,6 +106,8 @@ writing manifest
 success
 >>> Send a message (/? for help)
 ```
+
+最基本的对话聊天功能：
 
 ```
 >>> hello
@@ -141,6 +145,8 @@ Hello! 👋 How can I assist you today?
 <div align="center">
   <img src="https://www.runoob.com/wp-content/uploads/2025/12/1_AULV32ztnFjqhjOZg3NSEQ-1.jpg" />
 </div>
+
+把文件拖进PowerShell窗口，测试文件路径、中文、多模态：
 
 ```
 >>> "C:\Users\zzyna\Downloads\Neural Network.jpg"这张图片是什么
