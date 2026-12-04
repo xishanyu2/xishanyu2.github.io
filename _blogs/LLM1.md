@@ -107,6 +107,20 @@ success
 >>> Send a message (/? for help)
 ```
 
+Ollama 常用命令如下：
+
+| 命令                    | 功能        |
+| --------------------- | --------- |
+| `ollama pull <model>` | 下载模型      |
+| `ollama run <model>`  | 运行/对话     |
+| `ollama list`         | 查看已下载模型   |
+| `ollama ps`           | 查看已加载模型   |
+| `ollama stop <model>` | 停止对话      |
+| `ollama rm <model>`   | 删除模型      |
+| `ollama serve`        | 启动 API 服务 |
+
+日常使用频率最高的组合是 `run`、`list`、`ps`、`rm` 四个：跑模型、盘库存、看内存、清空间。
+
 最基本的对话聊天功能：
 
 ```
@@ -180,22 +194,6 @@ Thinking...
 简言之，这张图用抽象图形直观呈现了**输入图像→多层特征处理→输出类别**的分类任务逻辑，通过“猫的图片被正确分类”的案例，体现模型的学习与推理能力（下方“狗”可作为潜在的另一类输入示例，未实际参与本次分类流程）。
 ```
 
-Ollama 常用命令如下：
-
-| 命令                    | 功能        |
-| --------------------- | --------- |
-| `ollama pull <model>` | 下载模型      |
-| `ollama run <model>`  | 运行/对话     |
-| `ollama list`         | 查看已下载模型   |
-| `ollama ps`           | 查看已加载模型   |
-| `ollama stop <model>` | 停止对话      |
-| `ollama rm <model>`   | 删除模型      |
-| `ollama serve`        | 启动 API 服务 |
-
-日常使用频率最高的组合是 `run`、`list`、`ps`、`rm` 四个：跑模型、盘库存、看内存、清空间。
-
----
-
 ```
 (base) PS C:\Users\zzyna> ollama
 >>> E:\papers\Melitz2003翻译.doc总结这个文档
@@ -208,9 +206,7 @@ Here's a thinking process that leads to the suggested response:
     *   **Problem:** I am an AI text model. I do not have direct access to the user's local file system. I cannot read files from their specific drive (E:).
     *   **Knowledge Retrieval:** The filename mentions "Melitz2003". This refers to a very famous academic paper: James H. Melitz, "The Impact of Trade on IntraIndustry Specializations" (actually, the full title is "The Impact of Trade on Industry Concentration and Firm Heterogeneity", but it's better known as "Importing, Exporting, and Productivity" or specifically the *Trade and Productivity* paper).
     *   **Correction:** Wait, let me double-check Melitz's most famous 2003 paper. It is usually cited as Melitz (2003) "The Impact of Trade on Intra-Industry Specializations". Actually, looking at standard literature:
-
 ...
-
 ```
 
 可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（一直说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
