@@ -136,7 +136,7 @@ Hello! 👋 How can I assist you today?
 ```
 
 <div align="center">
-  <img src="https://www.runoob.com/wp-content/uploads/2025/12/1_AULV32ztnFjqhjOZg3NSEQ-1.jpg" width="200" />
+  <img src="https://www.runoob.com/wp-content/uploads/2025/12/1_AULV32ztnFjqhjOZg3NSEQ-1.jpg" />
 </div>
 
 ```
