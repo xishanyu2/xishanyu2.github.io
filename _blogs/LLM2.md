@@ -143,4 +143,6 @@ LM Studio + DeepSeek Harness
 	<img src='/images/Pasted image 20261204104248.png'>
 </div>
 
+---
+
 这样我们就能用DSH这个Agent，只不过模型“大脑”接的是Qwen3.8-27B，但已经能够长出“手脚”操作和新建、修改电脑文件了！
