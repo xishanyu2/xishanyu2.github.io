@@ -60,6 +60,8 @@ LM Studio + DeepSeek Harness
 	<img src='/images/Pasted image 20261204090533.png'>
 </div>
 
+---
+
 4、在Model Search里可以选择其它模型，这里我们选择`qwen3.8-27b`下载：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 091537.png'>
@@ -86,6 +88,8 @@ LM Studio + DeepSeek Harness
 <div align=center>
 	<img src='/images/Pasted image 20261204094320.png'>
 </div>
+
+---
 
 5、接下来我们给模型套一个Agent“外壳”，下载DSH：[DeepSeek Harness｜共探智能上限](https://www.deepseek.com/harness/)  
 安装好后登录，不需要充API，点击左下角头像进入设置：
