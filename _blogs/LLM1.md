@@ -135,6 +135,10 @@ Thinking Process:
 Hello! 👋 How can I assist you today?
 ```
 
+<div align="center">
+  <img src="https://www.runoob.com/wp-content/uploads/2025/12/1_AULV32ztnFjqhjOZg3NSEQ-1.jpg" width="200" />
+</div>
+
 ```
 >>> "C:\Users\zzyna\Downloads\Neural Network.jpg"这张图片是什么
 Added image 'C:\Users\zzyna\Downloads\Neural Network.jpg'
