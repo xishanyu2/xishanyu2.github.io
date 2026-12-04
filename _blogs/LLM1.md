@@ -221,5 +221,5 @@ Here's a thinking process that leads to the suggested response:
 
 可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（到最后也说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
 
-所以我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似端的界面窗口。
+所以我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口。
 
