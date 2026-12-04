@@ -57,7 +57,7 @@ LM Studio + DeepSeek Harness
 </div>
 
 <div align=center>
-	<img src='/images/Pasted image 202612040905334.png'>
+	<img src='/images/Pasted image 20261204090533.png'>
 </div>
 
 4、在Model Search里可以选择其它模型，这里我们选择`qwen3.8-27b`下载：
