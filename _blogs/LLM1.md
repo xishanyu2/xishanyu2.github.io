@@ -70,18 +70,18 @@ Ollama 0.40.21
 Select model to run: Type to filter...
 
   Recommended
-▸    glm-5.3-flash:cloud (Sign in required)
-	  Fast reasoning for coding and agentic workloads with 1M context and native image understanding
+▸   glm-5.3-flash:cloud (Sign in required)
+      Fast reasoning for coding and agentic workloads with 1M context and native image understanding
     kimi-k3.1-pro:cloud
-	  Long-horizon agentic reasoning with multimodal tool use
+      Long-horizon agentic reasoning with multimodal tool use
     deepseek-v4.1-flash:cloud
-	  Fast coding and agentic tool use with 1M context and native image understanding
+      Fast coding and agentic tool use with 1M context and native image understanding
     qwen3.5:4b
-	  Compact multimodal reasoning and tool use, ~6GB, (not downloaded)
+      Compact multimodal reasoning and tool use, ~6GB, (not downloaded)
     gemma4:12b
-	  Agentic workflows and multimodal reasoning, ~11GB, (not downloaded)
+      Agentic workflows and multimodal reasoning, ~11GB, (not downloaded)
     qwen3.8:27b
-	  Coding, research, and long-horizon agentic tasks, ~28GB, (not downloaded)
+      Coding, research, and long-horizon agentic tasks, ~28GB, (not downloaded)
 
 ↑/↓ navigate • enter selecy • ← back
 ```
