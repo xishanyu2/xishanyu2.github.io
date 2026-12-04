@@ -69,7 +69,7 @@ LM Studio + DeepSeek Harness
 
 ---
 
-[Qwen3.8-Flash-Next：全新架构，迈向极致性价比](https://qwen.ai/blog?id=qwen3.8-flash-next)
+[Qwen4-Max 重磅发布](https://www.qianwenai.com/)
 
 <div align=center>
 	<img src='/images/score.png'>
