@@ -73,7 +73,9 @@ LM Studio + DeepSeek Harness
 	<img src='/images/score.png'>
 </div>
 
-5、2026-08-14: Qwen3.8-27B is now available on [Hugging Face](https://huggingface.co/collections/Qwen/qwen38) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen38)
+---
+
+2026-08-14: Qwen3.8-27B is now available on [Hugging Face](https://huggingface.co/collections/Qwen/qwen38) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen38)
 
 > Hugging Face 是全球最大的 AI 模型开源社区，ModelScope 是国内阿里主导的魔搭社区，两者都是模型托管平台，Hugging Face 侧重国际生态和前沿模型，ModelScope 侧重中文场景和国内下载速度。
 
@@ -85,7 +87,7 @@ LM Studio + DeepSeek Harness
 	<img src='/images/Pasted image 20261204094320.png'>
 </div>
 
-6、接下来我们给模型套一个Agent“外壳”，下载DSH：[DeepSeek Harness｜共探智能上限](https://www.deepseek.com/harness/)  
+5、接下来我们给模型套一个Agent“外壳”，下载DSH：[DeepSeek Harness｜共探智能上限](https://www.deepseek.com/harness/)  
 安装好后登录，不需要充API，点击左下角头像进入设置：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 095342.png'>
@@ -96,17 +98,17 @@ LM Studio + DeepSeek Harness
 	<img src='/images/屏幕截图 2026-12-04 095750.png'>
 </div>
 
-「Provider ID」随便填一个（但一定要有），比如`lmstudio`
-「显示名称」是在上一张图里模型显示的名称，随便填比如`lmstudio`
-「API 协议」保持/选择「OpenAI Chat Completions」
-「API 密钥」随便填
-「API 地址」在LM Studio里，在Model Server里「Reachable at:」，复制后填入DSH时需要在写成`http://127.0.0.1:1234/v1`
+「Provider ID」随便填一个（但一定要有），比如`lmstudio`  
+「显示名称」是在上一张图里模型显示的名称，随便填比如`lmstudio`  
+「API 协议」保持/选择「OpenAI Chat Completions」  
+「API 密钥」随便填  
+「API 地址」在LM Studio里，在Model Server里「Reachable at:」，复制后填入DSH时需要在写成`http://127.0.0.1:1234/v1`  
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 102740.png'>
 </div>
 > 先加载模型(Load Model)选择下载好的`qwen3.8-27b`，再点状态(status)：Stopped->(Starting)->Running
 
-点击「添加模型」，「模型ID」写`qwen/qwen3.8-27b`（即上图中各个模型llm后的蓝色字段）
+点击「添加模型」，「模型ID」写`qwen/qwen3.8-27b`（即上图中各个模型llm后的蓝色字段）  
 「显示名称」是在DSH界面换选时显示的名称可以填`Qwen3.8-27B`：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-04 10243.png'>
@@ -117,7 +119,7 @@ LM Studio + DeepSeek Harness
 	<img src='/images/屏幕截图 2026-12-04 103817.png'>
 </div>
 
-7、同样测试是否能简单对话：
+6、同样测试是否能简单对话：
 <div align=center>
 	<img src='/images/Pasted image 20261204104223.png'>
 </div>
