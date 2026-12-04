@@ -83,7 +83,7 @@ Select model to run: Type to filter...
 	qwen3.8:27b
 	  Coding, research, and long-horizon agentic tasks, ~28GB, (not downloaded)
 
-↑/↓ navigate • enter launch • → configure • esc quit
+↑/↓ navigate • enter selecy • ← back
 ```
 
 根据自己的电脑配置选择合适（能带得动）的模型：
