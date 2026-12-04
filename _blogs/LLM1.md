@@ -142,11 +142,11 @@ Thinking Process:
 Hello! 👋 How can I assist you today?
 ```
 
+把文件拖进PowerShell窗口，测试文件路径、中文、多模态：
+
 <div align="center">
   <img src="https://www.runoob.com/wp-content/uploads/2025/12/1_AULV32ztnFjqhjOZg3NSEQ-1.jpg" />
 </div>
-
-把文件拖进PowerShell窗口，测试文件路径、中文、多模态：
 
 ```
 >>> "C:\Users\zzyna\Downloads\Neural Network.jpg"这张图片是什么
