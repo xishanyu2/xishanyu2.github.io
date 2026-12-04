@@ -84,6 +84,8 @@ LM Studio + DeepSeek Harness
 	<img src='/images/Pasted image 20261204094238.png'>
 </div>
 
+---
+
 <div align=center>
 	<img src='/images/Pasted image 20261204094320.png'>
 </div>
