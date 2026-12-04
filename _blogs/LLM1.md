@@ -171,7 +171,6 @@ Thinking...
 简言之，这张图用抽象图形直观呈现了**输入图像→多层特征处理→输出类别**的分类任务逻辑，通过“猫的图片被正确分类”的案例，体现模型的学习与推理能力（下方“狗”可作为潜在的另一类输入示例，未实际参与本次分类流程）。
 ```
 
-
 | 命令                    | 功能        |
 | --------------------- | --------- |
 | `ollama pull <model>` | 下载模型      |
@@ -181,6 +180,7 @@ Thinking...
 | `ollama stop <model>` | 停止对话      |
 | `ollama rm <model>`   | 删除模型      |
 | `ollama serve`        | 启动 API 服务 |
+
 日常使用频率最高的组合是 run、list、ps、rm 四个：跑模型、盘库存、看内存、清空间。
 
 [Docker Desktop: The #1 Containerization Tool for Developers | Docker](https://www.docker.com/products/docker-desktop/)
