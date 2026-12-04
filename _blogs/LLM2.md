@@ -78,7 +78,6 @@ LM Studio + DeepSeek Harness
 ---
 
 2026-08-14: Qwen3.8-27B is now available on [Hugging Face](https://huggingface.co/collections/Qwen/qwen38) and [ModelScope](https://www.modelscope.cn/collections/Qwen/Qwen38)
-
 > Hugging Face 是全球最大的 AI 模型开源社区，ModelScope 是国内阿里主导的魔搭社区，两者都是模型托管平台，Hugging Face 侧重国际生态和前沿模型，ModelScope 侧重中文场景和国内下载速度。
 
 <div align=center>
