@@ -195,7 +195,6 @@ Thinking...
 ```
 
 ```
-(base) PS C:\Users\zzyna> ollama
 >>> E:\papers\Melitz2003翻译.doc总结这个文档
 Thinking...
 Here's a thinking process that leads to the suggested response:
