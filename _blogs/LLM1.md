@@ -250,6 +250,8 @@ Ollama原生聊天框界面：
 	<img src='/images/屏幕截图 2026-12-05 153014.png'>
 </div>
 
+---
+
 也可以下载安装[Docker](https://www.docker.com/products/docker-desktop/)+[Open WebUI](https://openwebui.com/)
 > Open WebUI 是 AI 的家：一个可扩展、易于使用的自托管平台，支持完全离线运行。通过 Ollama 连接本地模型，使用兼容 OpenAI 的 API 连接本地和云端模型。
 
@@ -258,4 +260,3 @@ Ollama原生聊天框界面：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-05 142246.png'>
 </div>
-
