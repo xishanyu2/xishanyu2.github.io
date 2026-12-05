@@ -255,6 +255,8 @@ Here's a thinking process that leads to the suggested response:
 	<img src='/images/屏幕截图 2026-12-05 133908.png'>
 </div>
 
+---
+
 打开open-webui对应的Port(s)网址：`localhost:3000`，就可以使用Open WebUI了：
 
 <div align=center>
