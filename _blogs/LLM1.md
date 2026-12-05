@@ -241,9 +241,7 @@ Here's a thinking process that leads to the suggested response:
 
 可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（到最后也说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
 
-我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口。
-
-下载安装好后还需要[open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)](https://github.com/open-webui/open-webui)
+我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口，使用[Open WebUI: Self-Hosted AI Platform](https://openwebui.com/)
 > Open WebUI 是 AI 的家：一个可扩展、易于使用的自托管平台，支持完全离线运行。通过 Ollama 连接本地模型，使用兼容 OpenAI 的 API 连接本地和云端模型。
 
 分别把Open WebUI和Ollama下载和拉到Docker里面：
