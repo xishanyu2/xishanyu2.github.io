@@ -107,21 +107,42 @@ success
 >>> Send a message (/? for help)
 ```
 
-Ollama 常用命令如下：
+Ollama 常用命令都是`ollama run <model>`的形式：
+```
+(base) PS C:\Users\zzyna> ollama -h
+Large language model runner
 
-| 命令                    | 功能        |
-| --------------------- | --------- |
-| `ollama pull <model>` | 下载模型      |
-| `ollama run <model>`  | 运行/对话     |
-| `ollama list`         | 查看已下载模型   |
-| `ollama ps`           | 查看已加载模型   |
-| `ollama stop <model>` | 停止对话      |
-| `ollama rm <model>`   | 删除模型      |
-| `ollama serve`        | 启动 API 服务 |
+Usage:
+  ollama [flags]
+  ollama [command]
 
-日常使用频率最高的组合是 `run`、`list`、`ps`、`rm` 四个：跑模型、盘库存、看内存、清空间。
+Available Commands:
+  serve        Start Ollama
+  create       Create a model
+  show         Show information for a model
+  run          Run a model
+  stop         Stop a running model
+  pull         Pull a model from a registry
+  push         Push a model to a registry
+  signin       Sign in to ollama.com
+  signout      Sign out from ollama.com
+  list         List models
+  ps           List running models
+  cp           Copy a model
+  rm           Remove a model
+  launch       Launch the Ollama menu or an integration
+  help         Help about any command
 
-最基本的对话聊天功能：
+Flags:
+  -h, --help         help for ollama
+      --nowordwrap   Don't wrap words to the next line automatically
+      --verbose      Show timings for response
+  -v, --version      Show version information
+
+Use "ollama [command] --help" for more information about a command.
+```
+
+模型最基本的对话聊天功能：
 
 ```
 >>> hello
@@ -220,5 +241,25 @@ Here's a thinking process that leads to the suggested response:
 
 可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（到最后也说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
 
-所以我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口。
+我们进一步使用[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口。
+
+下载安装好后还需要[open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)](https://github.com/open-webui/open-webui)
+> Open WebUI 是 AI 的家：一个可扩展、易于使用的自托管平台，支持完全离线运行。通过 Ollama 连接本地模型，使用兼容 OpenAI 的 API 连接本地和云端模型。
+
+分别把Open WebUI和Ollama下载和拉到Docker里面：
+
+`docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`
+
+`docker run -d -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama`
+
+可以在Docker里看到：
+<div align=center>
+	<img src='/images/屏幕截图 2026-12-05 133908.png'>
+</div>
+
+打开open-webui对应的Port(s)网址：`localhost:3000`，就可以使用Open WebUI了：
+
+<div align=center>
+	<img src='/images/屏幕截图 2026-12-05 134244.png'>
+</div>
 
