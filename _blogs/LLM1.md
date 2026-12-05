@@ -144,6 +144,8 @@ Flags:
 Use "ollama [command] --help" for more information about a command.
 ```
 
+---
+
 测试最基本的对话聊天功能：
 
 ```
