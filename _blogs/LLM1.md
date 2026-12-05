@@ -107,6 +107,8 @@ success
 >>> Send a message (/? for help)
 ```
 
+---
+
 Ollama 常用命令都是`ollama run <model>`的形式：
 ```
 (base) PS C:\Users\zzyna> ollama -h
