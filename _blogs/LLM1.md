@@ -109,7 +109,7 @@ success
 
 ---
 
-Ollama 常用命令都是`ollama run <model>`的形式：
+在对话时可以Ctrl+D回到Ollama。一些常用命令是`ollama run <model>`的形式：
 ```
 (base) PS C:\Users\zzyna> ollama -h
 Large language model runner
@@ -144,7 +144,7 @@ Flags:
 Use "ollama [command] --help" for more information about a command.
 ```
 
-模型最基本的对话聊天功能：
+测试最基本的对话聊天功能：
 
 ```
 >>> hello
