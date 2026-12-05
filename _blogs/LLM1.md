@@ -245,23 +245,15 @@ Here's a thinking process that leads to the suggested response:
 
 可以看到，Ollama在PowerShell里面不能直接读取文件，所以模型只能根据问题(Q)参考训练时的语料，就容易出现幻觉（到最后也说不对论文的正确标题），实测模型思考(T)过程很长，且没有回答(A)。
 
-我们进一步下载安装[Docker](https://www.docker.com/products/docker-desktop/)，同时让模型拥有类似网页端的界面窗口，使用[Open WebUI: Self-Hosted AI Platform](https://openwebui.com/)
-> Open WebUI 是 AI 的家：一个可扩展、易于使用的自托管平台，支持完全离线运行。通过 Ollama 连接本地模型，使用兼容 OpenAI 的 API 连接本地和云端模型。
-
-分别把Open WebUI和Ollama下载和拉到Docker里面：
-
-`docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`
-
-`docker run -d -v ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama`
-
-可以在Docker里看到：
+Ollama原生聊天框界面：
 <div align=center>
-	<img src='/images/屏幕截图 2026-12-05 143757.png'>
+	<img src='/images/屏幕截图 2026-12-05 153014.png'>
 </div>
 
----
+也可以下载安装[Docker](https://www.docker.com/products/docker-desktop/)+[Open WebUI](https://openwebui.com/)
+> Open WebUI 是 AI 的家：一个可扩展、易于使用的自托管平台，支持完全离线运行。通过 Ollama 连接本地模型，使用兼容 OpenAI 的 API 连接本地和云端模型。
 
-打开🟢open-webui对应的Port(s)网址：`localhost:3000`，就可以使用Open WebUI了：
+分别把Open WebUI和Ollama拉到Docker里面，在Docker里打开🟢open-webui对应的Port(s)网址：`localhost:3000`，就可以使用Open WebUI了：
 
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-05 142246.png'>
