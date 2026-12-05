@@ -254,7 +254,7 @@ Here's a thinking process that leads to the suggested response:
 
 可以在Docker里看到：
 <div align=center>
-	<img src='/images/屏幕截图 2026-12-05 133908.png'>
+	<img src='/images/屏幕截图 2026-12-05 143757.png'>
 </div>
 
 ---
