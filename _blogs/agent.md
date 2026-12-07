@@ -40,4 +40,3 @@ AI每天都在生产海量内容，但真正有用的极少；换言之，信息
 [^4]: [麻省理工科技评论-没错，AI会让我们变笨，但是还有救](https://www.mittrchina.com/news/detail/15374)
 [^5]: [当大学生不抬头、不听课、不交流](https://mp.weixin.qq.com/s/7p1B7flD7cibUhH4k-oSHQ)
 [^6]: [AI“魔法对轰”下，越来越难毕业的大学生-36氪](https://www.36kr.com/p/4094958979924487)
-[^7]: [Apriori Knowledge in an Era of Computational Opacity: The Role of AI in Mathematical Discovery](https://arxiv.org/abs/2403.15437)
