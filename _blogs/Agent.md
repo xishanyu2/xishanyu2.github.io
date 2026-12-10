@@ -50,6 +50,14 @@ AI时代真正重要的竞争优势可能不再来自单纯使用更先进的模
   <img src='https://assets.claude.com/c31ec00df169743b88562ec419df063053313cfd.png?w=1440&q=70&fm=webp&fit=max' />
 </div>
 
+那么企业是否真的开始采用AI了呢，以及这种采用如何改变招聘和用工结构？北大国发院与世界银行研究团队在2026年7月发表的《Now Hiring: Firm-Level Adoption of Generative AI in China》，利用2015-2025年中国三大招聘平台的约7200万条招聘信息，追踪了中国企业对生成式AI的采用情况。[^13]将企业首次发布明确要求生成式AI工具或技术技能的招聘信息视为该企业开始采用生成式AI的标志。研究发现，中国企业的生成式AI采用在ChatGPT于2022年11月发布后逐渐增长，并在DeepSeek-R1于2025年1月开放后明显加速，但企业之间存在巨大的差异：截至2025年底，约21%的上市公司已经发布过生成式AI相关岗位，而非上市公司的比例仅约为0.2%；企业规模越大、属于市场服务业、此前拥有AI人才的企业，越有可能采用生成式AI；换句话说，AI并不是以同样的速度进入所有企业，拥有更多资金、技术人才和组织能力的企业，往往更早开始布局。值得注意的是，AI相关人才需求已经不再局限于传统的计算机和信息技术部门，研究将招聘岗位划分为技术、生产、销售、行政和财务五类，发现生成式AI技能要求正在向非技术岗位扩散；这意味着，AI逐渐从一个独立的技术部门工具，变成跨部门的工作技能和生产要素。
+
+另一篇NBER工作论文《Firm Data on AI》从企业管理者的角度，提供了AI采用与就业、生产率之间关系的跨国证据。[^14]研究在2026年夏季调查了美国、英国、德国、澳大利亚、加拿大、墨西哥和南非近9,000名企业CEO、CFO及高级管理人员，结果显示，截至2026年年中，约78%的受访企业已经使用某种形式的AI技术；企业高管每周平均使用AI约2.1小时，高于2026年初的1.5小时。
+
+<div align="center">
+  <img src='/images/w34836_34.png' />
+</div>
+
 ## 三、三次跃迁与五组比较
 
 以下是我为“实验室研究范式与技术创新研讨会”准备的报告材料，应该能反映这部分我的思考：
@@ -70,4 +78,5 @@ AI时代真正重要的竞争优势可能不再来自单纯使用更先进的模
 [^10]: [How cooked is your job? Find it on the AI chart](https://cookedchart.com/)
 [^11]: [How Cooked Is Your Job? Chart, Pay & AI Exposure Test](https://howcookedisyourjob.com/?job=software-developers)
 [^12]: [Working with AI \ Anthropic](https://www.anthropic.com/research/working-with-ai)
-
+[^13]: [Now Hiring: Firm-Level Adoption of Generative AI in China](https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/now-hiring-firm-level-adoption-of-generative-ai-in-china)
+[^14]: [Firm AI Use Dashboard](https://www.firm-data-ai.com/)
