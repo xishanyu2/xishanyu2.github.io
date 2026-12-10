@@ -72,6 +72,8 @@ AI采用率快速上升，并不意味着企业已经大规模裁员。调查显
 
 ---
 
+### References
+
 [^1]: [麻省理工科技评论-“量化”大脑转速：人类信息处理速度只有10比特/秒？](https://www.mittrchina.com/news/detail/14235)
 [^2]: [Latent Space as a New Medium - by Kevin Kelly - KK](https://kevinkelly.substack.com/p/latent-space-as-a-new-medium)
 [^3]: [The Memory Paradox: Why Our Brains Need Knowledge in an Age of AI](https://arxiv.org/abs/2506.11015)
