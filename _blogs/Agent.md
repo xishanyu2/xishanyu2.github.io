@@ -1,7 +1,7 @@
 ---
 title: Core Insights in the AI Agent Era (2)
 date: 2026-11-24
-permalink: /blogs/agent
+permalink: /blogs/Agent
 ---
 
 What is left for people in the AGI era?
@@ -26,11 +26,11 @@ AI每天都在生产海量内容，但真正有用的极少；换言之，信息
 
 ## 二、AI替代研究者与新一轮竞争优势
 
-## 三、两组trade-off
+## 三、三次跃迁与五组比较
 
-### AI的经济学：API调用与本地部署、模型大小与成本
+以下是我为“实验室研究范式与技术创新研讨会”准备的报告材料，应该能大致反映这部分我的思考：
 
-### Agent的委托代理问题：自主权与验证成本
+[从 Text as Data 到 Agentic Research：大模型时代的经济学科研范式变革](http://xishanyu2.github.io/files/ai_report.pdf)
 
 ---
 
