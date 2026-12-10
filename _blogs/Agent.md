@@ -82,7 +82,7 @@ AI对企业的影响不仅取决于技术能力，也取决于不同层级员工
 [^4]: [麻省理工科技评论-没错，AI会让我们变笨，但是还有救](https://www.mittrchina.com/news/detail/15374)
 [^5]: [当大学生不抬头、不听课、不交流](https://mp.weixin.qq.com/s/7p1B7flD7cibUhH4k-oSHQ)
 [^6]: [AI“魔法对轰”下，越来越难毕业的大学生-36氪](https://www.36kr.com/p/4094958979924487)
-[^7]: [Claude has improved on a longstanding lower bound for the fraction of zeros of the Riemann zeta function that satisfy the Riemann hypothesis \ Anthropic](https://www.anthropic.com/research/riemann-zeta?trk=public_post_comment-text)
+[^7]: [Learning more about Claude's mathematical capabilities](https://www.anthropic.com/research/riemann-zeta?trk=public_post_comment-text)
 [^8]: [Alpöge/Claude proof of the Generalized Riemann Hypothesis](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/)
 [^9]: [Labor market impacts of AI: A new measure \ Anthropic](https://www.anthropic.com/research/labor-market-impacts)
 [^10]: [How cooked is your job? Find it on the AI chart](https://cookedchart.com/)
