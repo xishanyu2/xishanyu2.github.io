@@ -133,6 +133,6 @@ Scott Wallsten的研究报告《Is AI Replacing Human Research Assistants? Evide
 [^17]: [paulgp/ai-working-paper-deluge: Are people writing more papers in the age of AI? Working-paper & journal-submission growth across arXiv, NBER, SSRN, and AEA journals.](https://github.com/paulgp/ai-working-paper-deluge/tree/main)
 [^18]: [AI use in arXiv economics papers](https://kimballmartin.github.io/ai-use/economics/index.html)
 [^19]: [AI Agents and Prompt Engineering in Econometric Coding](https://www.nber.org/papers/w35588)
-[^20]: [AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science | PNAS](https://www.pnas.org/doi/10.1073/pnas.2524747123)
-[^21]: [SocialCatalystLab/ape-papers: Can policy evaluation be automated? Or inevitably create hallucinated AI slop? We are trying to find out.](https://github.com/SocialCatalystLab/ape-papers?utm_source=chatgpt.com)
+[^20]: [AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science](https://www.pnas.org/doi/10.1073/pnas.2524747123)
+[^21]: [SocialCatalystLab/ape-papers: Can policy evaluation be automated? Or inevitably create hallucinated AI slop? We are trying to find out.](https://github.com/SocialCatalystLab/ape-papers)
 [^22]: [Is AI Replacing Human Research Assistants? Evidence from NBER Working Papers - Publications - The Technology Policy Institute](https://techpolicyinstitute.org/publications/antitrust-and-competition/is-ai-replacing-human-research-assistants-evidence-from-nber-working-papers/)
