@@ -81,7 +81,7 @@ AI能够快速生成文本，**经济学论文中的AI占比明显上升**。Pau
 Paul还对比了2022–2024年与2024–2026年两个阶段的论文年均增长率，分析了多个主流学术平台与经济学期刊的数据，核心结论是：在生成式AI普及后，学术论文的产出增速确实略有上升，但远未达到所谓的“AI论文泛滥（deluge）”的程度。[^17]Kimball Martin制作了一个用于追踪AI在arXiv经济学论文中使用情况的在线数据统计网站，通过分析经济学论文中作者披露的AI使用声明，统计AI究竟参与了研究过程还是仅仅辅助论文写作，以及AI在经济学科研中的实际参与程度。[^18]
 
 <div align="center">
-  <img src='https://github.com/paulgp/ai-working-paper-deluge/blob/main/figures/growth_summary.png' />
+  <img src='https://substackcdn.com/image/fetch/$s_!0qNE!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F624a6783-7746-4284-9028-c987ee1b7555_1680x980.png' />
 </div>
 
 ---
