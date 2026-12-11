@@ -70,6 +70,28 @@ AI对企业的影响不仅取决于技术能力，也取决于不同层级员工
 
 ## 三、AI进入科研，我们还剩什么？
 
+AI能够快速生成文本，**经济学论文中的AI占比明显上升**。Paul Goldsmith-Pinkham借助Pangram等工具按约300词窗口检测2022–2026年的NBER和arXiv论文发现，2022年几乎没有被判为AI的片段；最新统计约50%的arXiv论文和约25%的NBER论文至少包含一个AI窗口，且随着智能体（agentic AI）的兴起而加速。[^16]被检测出AI特征的段落往往因为用词更长而显得**可读性更低**，引发的担忧主要集中在**核查成本增加**（需要花更多精力验证内容与细节）以及作者署名/贡献归属等问题。
+
+<div align="center">
+  <img src='[/images/w34836_34.png](https://substackcdn.com/image/fetch/$s_!h2sd!,w_1272,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd64b874e-1038-4d32-90b1-18392c9eef98_1757x1018.png)' />
+</div>
+
+---
+
+Paul还对比了2022–2024年与2024–2026年两个阶段的论文年均增长率，分析了多个主流学术平台与经济学期刊的数据，核心结论是：在生成式AI普及后，学术论文的产出增速确实略有上升，但远未达到所谓的“AI论文泛滥（deluge）”的程度。[^17]Kimball Martin制作了一个用于追踪AI在arXiv经济学论文中使用情况的在线数据统计网站，通过分析经济学论文中作者披露的AI使用声明，统计AI究竟参与了研究过程还是仅仅辅助论文写作，以及AI在经济学科研中的实际参与程度。[^18]
+
+<div align="center">
+  <img src='https://github.com/paulgp/ai-working-paper-deluge/blob/main/figures/growth_summary.png?raw=true' />
+</div>
+
+---
+
+NBER文章《AI Agents and Prompt Engineering in Econometric Coding》研究了大语言模型在经济学计量分析编程中的表现，比较了不同统计软件（Stata、R、Python）、提示词策略（零样本与少样本提示）以及AI自主程度（普通聊天机器人、自我修复和自主智能体）对代码生成准确率的影响。[^19]研究利用Claude Sonnet 4.6和GPT-5.4两个模型，在21项计量经济学与统计任务上进行了共9,072次实验，发现允许AI自主运行代码、检查结果并修改错误能够显著提高任务成功率：Claude的成功率从普通聊天模式下的83.1%提升至95.9%，GPT则从81.8%提升至97.3%；相比之下，少样本提示带来的提升较小，尤其是在AI能够自主执行和修正代码时，提示词示例的额外作用几乎消失。此外，AI智能体还缩小了在不同软件之间的编程表现差距，但仍可能出现代码能够正常运行、却使用了错误计量方法或错误理解研究要求的问题。因此，**AI智能体能够显著提升经济学计量编程的效率和准确率，但研究者仍需负责核查模型设定、计量方法和最终结果，不能将代码运行成功等同于研究结论正确。**
+
+PNAS论文《AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science》通过一项随机对照实验，比较了纯人工、人工借助AI以及AI自主主导三种模式在定量社会科学研究复现中的表现。[^20]研究将288名研究者分为103个团队，要求他们在七小时内复现已发表论文的实证结果、识别代码错误并提出稳健性检验。结果发现，纯人工团队和AI辅助团队的复现成功率分别为94%和91%，两者没有显著差异，但均明显高于AI主导团队的37%；在发现重大代码错误和提出高质量稳健性检验方面，纯人工团队也表现更好。研究表明，**尽管大语言模型能够参与科研并辅助研究者完成部分任务，但目前尚不能可靠地独立承担复杂的实证研究验证工作，专业研究者的判断和监督仍然不可或缺。**
+
+**APE Working Papers**是苏黎世大学的一个项目（Autonomous Policy Evaluation，自主政策评估），由AI智能体自动生成一批政策评估经济学工作论文，测试AI在选题、抓数据、写代码、撰写论文到审稿全流程中的表现。 [^21]论文主要由Claude系列模型及后续接入的Claude Code、Codex CLI等工具自动生成，四个月内共生成约**1,000 篇**政策评估工作论文，使用GPT-5.5作为验证器检查发现**每一篇论文都存在问题**（平均每篇约 4.3 条），涉及复现失败、正文与表格矛盾、论文与代码不符及数据问题等（未审查因果识别本身）。项目宣布已暂停无差别生成，转而启动第二批1,000个选题的对照实验，重点测试多智能体系统能否通过“生成—验证—修改”的闭环实现自我迭代改进。这对恶魔未来研究范式的启示是**人机协同的合理分工**：将“检查代码与正文一致性、排查低级数据错误”交给自动化AI验证器，既快又准；而“提出有价值的科学问题、设计严谨的因果识别策略”仍高度依赖人类经济学家的专业判断。
+
 下面是我为“实验室研究范式与技术创新研讨会”准备的报告材料，结合我自己的科研经历，主要探讨了经济学研究的方法更新与范式转变，以及在实际运用中面对不同trade-off时如何权衡选择。
 
 [从 Text as Data 到 Agentic Research：大模型时代的经济学科研范式变革](http://xishanyu2.github.io/files/ai_report.pdf)
@@ -93,3 +115,9 @@ AI对企业的影响不仅取决于技术能力，也取决于不同层级员工
 [^13]: [Now Hiring: Firm-Level Adoption of Generative AI in China](https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/now-hiring-firm-level-adoption-of-generative-ai-in-china)
 [^14]: [Firm AI Use Dashboard](https://www.firm-data-ai.com/)
 [^15]: [Mind the Gap: AI Adoption in Europe and the U.S.](https://www.nber.org/papers/w34995)
+[^16]: [How do we know if writing is AI?](https://paulgp.substack.com/p/how-do-we-know-if-writing-is-ai)
+[^17]: [paulgp/ai-working-paper-deluge: Are people writing more papers in the age of AI? Working-paper & journal-submission growth across arXiv, NBER, SSRN, and AEA journals.](https://github.com/paulgp/ai-working-paper-deluge/tree/main)
+[^18]: [AI use in arXiv economics papers](https://kimballmartin.github.io/ai-use/economics/index.html)
+[^19]: [AI Agents and Prompt Engineering in Econometric Coding](https://www.nber.org/papers/w35588)
+[^20]: [AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science | PNAS](https://www.pnas.org/doi/10.1073/pnas.2524747123)
+[^21]: [SocialCatalystLab/ape-papers: Can policy evaluation be automated? Or inevitably create hallucinated AI slop? We are trying to find out.](https://github.com/SocialCatalystLab/ape-papers?utm_source=chatgpt.com)
