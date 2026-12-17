@@ -72,6 +72,8 @@ Strata已经是一个Agent了，但是添加文件有数量和大小限制：
 	<img src='/images/Pasted image 20261217105938.png'>
 </div>
 
+---
+
 三、再外接一个Agent（以Hermes为例，WorkBuddy等同理）
 
 在官网下载安装[Hermes AI Agent by Nous Research | Official Site](https://hermesagent.com/)
