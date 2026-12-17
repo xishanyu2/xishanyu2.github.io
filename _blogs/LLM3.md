@@ -61,7 +61,7 @@ Strata + Hermes
 
 可以在｢监控｣里查看模型实时运行状态：
 <div align=center>
-	<img src='/images/Strata-Monitor-2026-12-17.png'>
+	<img src='/images/Strata-Monitor.png'>
 </div>
 
 Strata已经是一个Agent了，但是添加文件有数量和大小限制：
