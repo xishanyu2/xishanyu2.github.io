@@ -79,7 +79,7 @@ Strata已经是一个Agent了，但是添加文件有数量和大小限制：
 
 在官网下载安装[Hermes AI Agent by Nous Research](https://hermesagent.com/)
 
-通过API密钥连接Strata下载的本地模型和Agent，在Strata里｢更多｣>｢API 服务｣>｢API 基础 URL｣，复制后粘贴到Agent相应的位置里即可：
+通过API密钥连接Strata下载的本地模型和Agent，在Strata里｢更多｣>｢API 服务｣>｢API 基础 URL｣，`http://127.0.0.1:47831/v1`复制粘贴到Agent相应的位置里即可：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-16 223510.png'>
 </div>
