@@ -4,7 +4,7 @@ date: 2026-12-17
 permalink: /blogs/LLM3
 ---
 
-Strata + Hermes
+Strata + Hermes Agent
 
 <div align=center>
 	<img src='/images/llm.jpg'>
