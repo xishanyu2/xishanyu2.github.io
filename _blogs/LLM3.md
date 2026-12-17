@@ -56,7 +56,7 @@ Strata + Hermes
 
 进入后的页面如下，可以在左下角看到下载加载的模型：
 <div align=center>
-	<img src='/images/屏幕截图 2026-12-15 102419.png'>
+	<img src='/images/屏幕截图 2026-12-17 105143.png'>
 </div>
 
 可以在｢监控｣里查看模型实时运行状态：
@@ -83,5 +83,7 @@ Strata已经是一个Agent了，但是添加文件有数量和大小限制：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-16 223510.png'>
 </div>
+
+---
 
 写在后面：
