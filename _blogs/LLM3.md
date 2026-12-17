@@ -56,7 +56,7 @@ Strata + Hermes
 
 进入后的页面如下，可以在左下角看到下载加载的模型：
 <div align=center>
-	<img src='/images/Pasted image 20261217105152.png'>
+	<img src='/images/屏幕截图 2026-12-15 102419.png'>
 </div>
 
 可以在｢监控｣里查看模型实时运行状态：
