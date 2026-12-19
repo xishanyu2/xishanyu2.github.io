@@ -54,6 +54,16 @@ Strata + Hermes Agent
 	<img src='/images/屏幕截图 2026-12-16 142124.png'>
 </div>
 
+下载好后如果做纯文本分析可以取消勾选图片识别能力，否则容易报错：
+
+<div align=center>
+	<img src='/images/屏幕截图 2026-12-19 161555.png'>
+</div>
+
+<div align=center>
+	<img src='/images/屏幕截图 2026-12-19 161612.png'>
+</div>
+
 进入后的页面如下，可以在左下角看到下载加载的模型：
 <div align=center>
 	<img src='/images/屏幕截图 2026-12-17 105143.png'>
